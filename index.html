@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مـن نـحـن؟ - كلان فاد</title>
+<style>
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background: #0a0a0a;
+  color: #d9d9d9;
+  line-height: 1.6;
+}
+header {
+  background: linear-gradient(180deg,#0a0a0a 0%,#141414 100%);
+  padding: 40px 20px;
+  border-bottom: 1px solid rgba(255,255,255,.05);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+header img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.1);
+}
+header .text {
+  max-width: 700px;
+  margin-right: 20px;
+}
+header h1 {
+  font-size: 36px;
+  margin: 0 0 12px;
+  color: #fff;
+}
+header p {
+  font-size: 16px;
+  color: #ccc;
+  margin: 0;
+}
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+section {
+  background:#111;
+  padding:20px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,.05);
+}
+section h2 {
+  font-size:28px;
+  margin-bottom:16px;
+  color:#fff;
+}
+section p {
+  font-size:16px;
+  margin-bottom:10px;
+  color:#ccc;
+}
+ul {
+  list-style: none;
+  padding:0;
+  margin:10px 0;
+}
+ul li {
+  margin-bottom:6px;
+  padding-left:10px;
+  position: relative;
+}
+ul li::before {
+  content: "•";
+  position: absolute;
+  left:0;
+  color:#ff5722;
+}
+footer {
+  text-align:center;
+  color:#777;
+  padding:20px 0;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="text">
+    <h1>مـن نـحـن؟</h1>
+  </div>
+  <img src="https://i.imgur.com/fiPUNpY.png" alt="صورة كلان فاد">
+</header>
+
+<main>
+  <section>
+    <p>🔥 كلان فاد – قوة، شجاعة، وتحدي بلا حدود!</p>
+    <p>انضموا إلينا لتكونوا جزءًا من أقوى تحالفات Roblox، حيث الشجاعة والذكاء والتكتيك هم أساس الفوز. 💪</p>
+    <p>⚔️ ميزات كلان فاد:</p>
+    <ul>
+      <li>تحديات يومية حماسية 🏆</li>
+      <li>حروب كلانية منظمة وقوية ⚔️</li>
+      <li>مجتمع ودود وداعم 💬</li>
+      <li>تدريب مستمر لتطوير مهاراتك 🎯</li>
+    </ul>
+    <p>💥 إذا كنت تبحث عن الكلان الذي يجمع بين القوة والمرح والتعاون، فاد هو مكانك! انضم اليوم وكن جزءًا من الأسطورة.</p>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> كلان فاد
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
